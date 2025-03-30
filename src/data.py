@@ -58,7 +58,7 @@ def compute_acf_and_thinning(samples, param_name, max_lag=200):
     threshold_color = "#d62728"  # Red for threshold line
     thinning_color = "#2ca02c"  # Green for thinning factor line
 
-    plt.figure(figsize=(4, 3), dpi=300)
+    plt.figure(figsize=(5, 4), dpi=300)
 
     # Plot autocorrelation bars with better aesthetics
     plt.bar(range(len(acf_values)), acf_values, width=1, alpha=0.7, 
