@@ -113,3 +113,12 @@ Includes visualizations of posterior predictive distributions, residual errors, 
 ## License
 
 This repository was submitted for academic assessment as part of the MPhil in Data Intensive Science. Redistribution without permission is not permitted.
+
+
+---
+
+## Use of Generative AI
+
+- I used Github's Copilot to help me automatically finish off some code blocks and also to quickly docstring my functions.
+
+- I used LLMs (ChatGPT) to help me create professional looking plots and occasionally to help me debug errors when i implemented something incorrectly.
