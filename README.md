@@ -24,20 +24,21 @@ Inference is performed via **Maximum Likelihood Estimation (MLE)** and **Hamilto
 
 | Path                         | Description                                                  |
 |------------------------------|--------------------------------------------------------------|
+| `dataverse_files/`           |  Data for project                                            |
 | `Notebooks/`                 | Jupyter notebooks for analysis, sampling, and MLE fitting    |
 | &nbsp;&nbsp;├ `MLE.ipynb`    | MLE pipeline using JAX and JAXopt                           |
 | &nbsp;&nbsp;├ `HMC_RT.ipynb` | HMC with radial-tangential model via NumPyro                |
 | &nbsp;&nbsp;├ `HMC_ISO.ipynb`| HMC with isotropic model                                    |
 | &nbsp;&nbsp;└ `Analysis.ipynb`| Posterior analysis, residuals, and WAIC computation         |
-| `Saved_Samples/`             | Posterior `.npz` files for RT and Isotropic models           |
+| `Saved_Samples/`             | Posterior `.npz` files for RT and Isotropic models and MLE results     |
 | `src/`                       | Source code modules                                          |
 | &nbsp;&nbsp;├ `models.py`    | Likelihood and geometry models (RT + Iso)                   |
-| &nbsp;&nbsp;├ `data.py`      | Segment structure and hole assignment utilities             |
+| &nbsp;&nbsp;├ `data.py`      | General utilities                                           |
 | &nbsp;&nbsp;└ `sampling.py`  | NumPyro model definitions and HMC runners                   |
-| `plots/`                     | Output plots used in analysis and report                    |
-| `dev.ipynb`                  | Rough Development Workflow for whole project                |
-| `Report.pdf`                 | Final submitted report (2959 words)                         |
-| `S2_Coursework.pdf`          | Official brief and assessment criteria                      |
+| `plots/`                     | Output plots                                                |
+| `dev.ipynb`                  | Rough Development notebook for whole project                |
+| `Report.pdf`                 | Final submitted report (2995 words)                         |
+| `S2_Coursework.pdf`          | Official coursework document                                |
 | `README.md`                  | This file                                                   |
 
 ---
@@ -73,7 +74,7 @@ jupyter notebook HMC_RT.ipynb
 jupyter notebook HMC_ISO.ipynb
 ```
 
-Posterior samples are automatically saved to `.npz` files in `Saved_Samples/`.
+We can load in the posterior samples that we obtained from running the MCMC 40,000 over 6 chains and re-create the results in the paper.
 
 4. **Analyze Results**
 
