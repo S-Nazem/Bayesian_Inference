@@ -20,6 +20,12 @@ Inference is performed via **Maximum Likelihood Estimation (MLE)** and **Hamilto
 
 ---
 
+# 📄 Read the Full Report
+
+**[Click here to view the PDF](Report.pdf)**
+
+---
+
 ## Repository Structure
 
 | Path                         | Description                                                  |
